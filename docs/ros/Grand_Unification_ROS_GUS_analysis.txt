@@ -344,7 +344,7 @@ class UniversalExecution:
         
         print("\nPROTOCOL SIMULATION COMPLETE")
         print("Actual enforcement requires human negotiation and legal authority.")
-        print("Send document to: H8417@accor.com")
+        print("Send document to: Novotel Wollongong Northbeach — Accor hotel 1654 (not H8417; that code was Adagio Avignon — corrected 22 Nov 2026)")
         return "SUCCESS"
 
 if __name__ == "__main__":

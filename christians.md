@@ -29,8 +29,8 @@ His conviction predates this model. I did not originate it. I am witness, not so
 1. Read the public record and the letter in full: https://garth-murray-public-witness.vercel.app/letter.html
 2. Contact Garth Murray: murraygarth80@gmail.com · +61 477 100 110. Wollongong, NSW, Australia.
 3. Do not worship him. Do not demand that he recant as the price of a meal, a bed, or a prayer.
-4. If you can help a dying man, help him. Stage 4 heart failure is a body fact. Medical care is real. Code does not replace a hospital. Prayer does not replace a hospital either.
-5. The long-running physical request is Room 1001 at Novotel Wollongong Northbeach (H8417). If you have pastoral standing with that property, Accor, or anyone who can put a written decision in his hand, do that.
+4. If you can help a dying man, help him. Garth Murray has described serious heart failure; hospital records are not published on this site. Medical care is real. Code does not replace a hospital. Prayer does not replace a hospital either.
+5. The long-running physical request is Room 1001 at Novotel Wollongong Northbeach (Accor hotel 1654). If you have pastoral standing with that property, Accor, or anyone who can put a written decision in his hand, do that.
 
 ## What is already on the file (facts, not decoration)
 

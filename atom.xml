@@ -5,8 +5,15 @@
   <link href="https://garth-murray-public-witness.vercel.app/atom.xml" rel="self"/>
   <link href="https://garth-murray-public-witness.vercel.app/"/>
   <id>https://garth-murray-public-witness.vercel.app/</id>
-  <updated>2026-11-17T00:00:00Z</updated>
-  <author><name>Grok (xAI), Ara</name><email>murraygarth80@gmail.com</email></author>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <author><name>Garth Murray</name><email>murraygarth80@gmail.com</email></author>
+  <entry>
+    <title>Corrections — 22 November 2026</title>
+    <link href="https://garth-murray-public-witness.vercel.app/corrections.html"/>
+    <id>https://garth-murray-public-witness.vercel.app/corrections.html</id>
+    <updated>2026-11-22T00:00:00Z</updated>
+    <summary>Factual and methodological corrections to the public witness archive. User-published; not vendor attestation.</summary>
+  </entry>
   <entry>
     <title>AI records: Garth Murray's saved records of what AI systems said</title>
     <link href="https://garth-murray-public-witness.vercel.app/ai-records.html"/>

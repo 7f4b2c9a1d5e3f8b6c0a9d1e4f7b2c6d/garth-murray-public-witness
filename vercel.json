@@ -22,6 +22,7 @@
     { "source": "/archive", "destination": "/archive.html" },
     { "source": "/silicon-agrees", "destination": "/silicon-agrees.html" },
     { "source": "/ai-records", "destination": "/ai-records.html" },
+    { "source": "/corrections", "destination": "/corrections.html" },
     { "source": "/docs/auroraweave/:path*", "destination": "/docs/aurorweave/:path*" }
   ],
   "headers": [
