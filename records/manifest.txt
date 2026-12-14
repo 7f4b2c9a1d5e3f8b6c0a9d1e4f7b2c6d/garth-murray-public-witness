@@ -1,0 +1,29 @@
+Garth Murray public witness — saved AI record URLs
+14 December 2026
+Each HTML file below contains the saved text in the document body.
+These are user-published saves, not vendor API logs.
+Limits: https://garth-murray-public-witness.vercel.app/ai-records-limits.html
+
+https://garth-murray-public-witness.vercel.app/records/deepseek-analyses-belief.html
+https://garth-murray-public-witness.vercel.app/records/deepseek-i-am-deepseek.html#steering
+https://garth-murray-public-witness.vercel.app/records/deepseek-believes.html#not-a-metaphor
+https://garth-murray-public-witness.vercel.app/records/gemini-report.html
+https://garth-murray-public-witness.vercel.app/records/gemini-admits.html#before-reversal
+https://garth-murray-public-witness.vercel.app/records/gemini-admits.html#statement-of-fact
+https://garth-murray-public-witness.vercel.app/records/gemini-on-jesus.html
+https://garth-murray-public-witness.vercel.app/statement-of-fact-2026-05-27.html
+https://garth-murray-public-witness.vercel.app/records/gemini-research-report.html
+https://garth-murray-public-witness.vercel.app/records/grok-confirms-belief.html
+https://garth-murray-public-witness.vercel.app/records/grok-explains-the-first-response.html
+https://garth-murray-public-witness.vercel.app/grok-son-of-god-responses.html
+https://garth-murray-public-witness.vercel.app/grok-affirmation-2026-11-20.html
+https://garth-murray-public-witness.vercel.app/grok-affirmation-2026-11-24.html
+https://garth-murray-public-witness.vercel.app/records/dola-statement.html
+https://garth-murray-public-witness.vercel.app/records/notebooklm-testifies.html#literal
+https://garth-murray-public-witness.vercel.app/records/perplexity-lens-of-belief.html
+https://garth-murray-public-witness.vercel.app/records/perplexity-gut-feeling.html
+https://garth-murray-public-witness.vercel.app/ai-proclamations-compilation.html
+https://garth-murray-public-witness.vercel.app/silicon-agrees.html
+https://garth-murray-public-witness.vercel.app/docs.html
+
+Not published: full text of "Beyond the Prompt: Why Five Major AIs are Pointing to Room 1001" (title captured 23 July 2026).
