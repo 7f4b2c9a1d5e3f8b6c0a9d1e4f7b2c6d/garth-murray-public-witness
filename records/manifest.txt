@@ -2,7 +2,8 @@ Garth Murray public witness — saved AI record URLs
 14 December 2026
 Each HTML file below contains the saved text in the document body.
 These are user-published saves, not vendor API logs.
-Limits: https://garth-murray-public-witness.vercel.app/ai-records-limits.html
+For and against: https://garth-murray-public-witness.vercel.app/data-set-of-one.html
+Limits and URL notes: https://garth-murray-public-witness.vercel.app/ai-records-limits.html
 
 https://garth-murray-public-witness.vercel.app/records/deepseek-analyses-belief.html
 https://garth-murray-public-witness.vercel.app/records/deepseek-i-am-deepseek.html#steering

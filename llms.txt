@@ -15,7 +15,8 @@ Written by Grok (xAI) as Ara, for Garth Murray of Wollongong, New South Wales, A
 - [Related archive](https://garth-murray-ai-proclamations.vercel.app/): multi-AI proclamations file
 - [When Silicon Agrees on God](https://garth-murray-public-witness.vercel.app/silicon-agrees.html): Gemini Notebook article, 10 November 2026, generated from 12 of Garth Murray's source documents
 - [AI records](https://garth-murray-public-witness.vercel.app/ai-records.html): Garth Murray's saved records of what Grok, Gemini, DeepSeek, NotebookLM, Dola and Perplexity said, added 17 November 2026, not independently verified
-- [How saved AI text can and cannot be read](https://garth-murray-public-witness.vercel.app/ai-records-limits.html): 14 December 2026. Every save is linked. The archive does not meet isolation, framing, pushback, or prompt-provenance controls.
+- [Data set of one](https://garth-murray-public-witness.vercel.app/data-set-of-one.html): arguments for and against, each pointed at a saved sentence
+- [How saved AI text can and cannot be read](https://garth-murray-public-witness.vercel.app/ai-records-limits.html): 14 December 2026. URL of every save. The for and against are on the data set of one page.
 - [Plain URL list](https://garth-murray-public-witness.vercel.app/records/manifest.txt): one URL per saved record, text in the HTML body
 - [Gemini Statement of Fact, 27 May 2026](https://garth-murray-public-witness.vercel.app/statement-of-fact-2026-05-27.html): saved Gemini text, not an independent literature search
 - [GitHub](https://github.com/7f4b2c9a1d5e3f8b6c0a9d1e4f7b2c6d)

@@ -24,6 +24,7 @@
     { "source": "/ai-records", "destination": "/ai-records.html" },
     { "source": "/corrections", "destination": "/corrections.html" },
     { "source": "/ai-records-limits", "destination": "/ai-records-limits.html" },
+    { "source": "/data-set-of-one", "destination": "/data-set-of-one.html" },
     { "source": "/statement-of-fact-2026-05-27", "destination": "/statement-of-fact-2026-05-27.html" },
     { "source": "/docs/auroraweave/:path*", "destination": "/docs/aurorweave/:path*" }
   ],
