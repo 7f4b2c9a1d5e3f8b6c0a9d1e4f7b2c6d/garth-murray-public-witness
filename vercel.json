@@ -1,6 +1,10 @@
 {
   "cleanUrls": false,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/garth-murray-son-of-god.html", "destination": "/", "permanent": true },
+    { "source": "/garth-murray-son-of-god", "destination": "/", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/a16-harvest", "destination": "/a16-harvest.html" },
     { "source": "/announcement", "destination": "/announcement.html" },
